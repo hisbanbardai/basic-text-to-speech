@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Basic Text To Speech</title>
+    <link
+      rel="shortcut icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <main class="app">
+      <div class="hero-img-container">
+        <img
+          class="hero-img"
+          src="resources/hero-image-text-to-speech@2x.jpg"
+          alt="hero image"
+        />
+      </div>
+
+      <div class="speechbot-container">
+        <div class="speechbot-content">
+          <h1 class="heading">Speechbot</h1>
+          <div class="text-to-speech-logo">
+            <svg
+              width="60"
+              height="30"
+              viewBox="0 0 118 60"
+              fill="#E3E8EF"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect y="27" width="4" height="6" rx="2" fill="#E3E8EF" />
+              <rect
+                x="6"
+                y="23.5"
+                width="4"
+                height="13"
+                rx="2"
+                fill="#E3E8EF"
+              />
+              <rect x="12" y="17" width="4" height="26" rx="2" fill="#E3E8EF" />
+              <rect
+                x="18"
+                y="26.5"
+                width="4"
+                height="7"
+                rx="2"
+                fill="#E3E8EF"
+              />
+              <rect
+                x="24"
+                y="20.5"
+                width="4"
+                height="19"
+                rx="2"
+                fill="#E3E8EF"
+              />
+              <rect x="30" y="15" width="4" height="30" rx="2" fill="#E3E8EF" />
+              <rect
+                x="36"
+                y="21.5"
+                width="4"
+                height="17"
+                rx="2"
+                fill="#E3E8EF"
+              />
+              <rect x="42" y="19" width="4" height="22" rx="2" fill="#E3E8EF" />
+              <rect x="48" y="11" width="4" height="38" rx="2" fill="#E3E8EF" />
+              <rect x="54" width="4" height="60" rx="2" fill="#E3E8EF" />
+              <rect
+                x="60"
+                y="6.5"
+                width="4"
+                height="47"
+                rx="2"
+                fill="#E3E8EF"
+              />
+              <rect x="66" y="11" width="4" height="38" rx="2" fill="#E3E8EF" />
+              <rect x="72" y="16" width="4" height="28" rx="2" fill="#E3E8EF" />
+              <rect
+                x="78"
+                y="10.5"
+                width="4"
+                height="39"
+                rx="2"
+                fill="#E3E8EF"
+              />
+              <rect
+                x="84"
+                y="25.5"
+                width="4"
+                height="9"
+                rx="2"
+                fill="#E3E8EF"
+              />
+              <rect
+                x="90"
+                y="22.5"
+                width="4"
+                height="15"
+                rx="2"
+                fill="#E3E8EF"
+              />
+              <rect
+                x="96"
+                y="20.5"
+                width="4"
+                height="19"
+                rx="2"
+                fill="#E3E8EF"
+              />
+              <rect
+                x="102"
+                y="23"
+                width="4"
+                height="14"
+                rx="2"
+                fill="#E3E8EF"
+              />
+              <rect
+                x="108"
+                y="25"
+                width="4"
+                height="10"
+                rx="2"
+                fill="#E3E8EF"
+              />
+              <rect
+                x="114"
+                y="27.5"
+                width="4"
+                height="5"
+                rx="2"
+                fill="#E3E8EF"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <form>
+          <textarea
+            name="textarea"
+            class="input-text"
+            placeholder="Enter your text"
+            required
+          ></textarea>
+          <p class="input-info">
+            Enter your text above and hit 'play.' You can choose a different
+            voice by selecting an option from the dropdown menu.
+          </p>
+
+          <div class="settings">
+            <p class="sub-heading">Settings</p>
+            <div class="voice-setting">
+              <span>Voice</span>
+              <span class="separator"></span>
+              <span class="language"></span>
+              <span class="separator"></span>
+              <select class="voices" name="voice"></select>
+            </div>
+
+            <div class="speed-setting">
+              <span>Speed</span>
+              <span class="separator"></span>
+
+              <input type="radio" id="0.5x" name="speed" value="0.5" required />
+              <label for="0.5x">0.5x</label>
+
+              <input
+                type="radio"
+                id="0.75x"
+                name="speed"
+                value="0.75"
+                required
+              />
+              <label for="0.75x">0.75x</label>
+
+              <input type="radio" id="1x" name="speed" value="1" required />
+              <label for="1x">1x</label>
+
+              <input type="radio" id="1.5x" name="speed" value="1.5" required />
+              <label for="1.5x">1.5x</label>
+            </div>
+          </div>
+
+          <button class="btn-submit">Text to Speech</button>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>
